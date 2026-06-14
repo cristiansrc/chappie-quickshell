@@ -1,0 +1,26 @@
+# Chappie Quickshell - Git Ignore
+
+# Build
+build/
+.qmldir/
+*.o
+*.obj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Temp
+*.tmp
+*.bak
+*~
+
+# QML cache
+*.qmlc
+*.jsc

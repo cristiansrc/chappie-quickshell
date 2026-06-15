@@ -1,6 +1,6 @@
 # Master Spec - chappie-quickshell
 
-**Lifecycle Status:** `planning`  
+**Lifecycle Status:** `awaiting-human-plan-approval`  
 **Owner:** Cris  
 **Project Path:** `projects/chappie-quickshell/`  
 **Branch:** `feature/widget-initial`  

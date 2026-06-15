@@ -1,7 +1,7 @@
 # Shared Context - Increment: widget-initial
 
 **Increment Name:** widget-initial  
-**Lifecycle Status:** `draft`  
+**Lifecycle Status:** `awaiting-human-plan-approval`  
 **Project:** chappie-quickshell  
 **Branch:** `feature/widget-initial`  
 **Created:** 2026-06-15  
@@ -11,7 +11,7 @@
 
 ## Current status
 
-`draft` — Master Spec local creada. Pendiente de revisión por Spec Validator.
+`awaiting-human-plan-approval` — Spec validada por Spec Validator. Pendiente de aprobación humana del plan antes de descomposición de tareas.
 
 ---
 
@@ -44,11 +44,11 @@
 
 ## Spec Validator Approval
 
-**verdict:** pending  
-**reviewed_at:** —  
+**verdict:** ready  
+**reviewed_at:** 2026-06-15  
 **validator_agent:** spec-validator  
-**artifact_set_reviewed:** —  
-**summary:** Awaiting initial review  
+**artifact_set_reviewed:** projects/chappie-quickshell/docs/specs/master_spec.md, projects/chappie-quickshell/docs/specs/.working/widget-initial-sdd-context.md, projects/chappie-quickshell/docs/specs/technical_debt.md, docs/architecture/integration-map.md, docs/specs/workspace_changes.md, docs/specs/master_spec.md  
+**summary:** Spec validada exitosamente. Arquitectura QML/Qt6 correcta, contratos de integración 100% consistentes con integration-map global, reglas de negocio sin ambigüedades, estructura SDD completa. Open questions técnicas no bloqueantes.  
 **invalidated_by_changes_since:** none
 
 ---
@@ -74,7 +74,7 @@
 
 | ID | Severity | Finding | Artifact | Action Required |
 |---|---|---|---|---|
-| — | — | No findings yet (awaiting review) | — | — |
+| — | — | No findings. Spec aprobada sin observaciones bloqueantes. | — | — |
 
 ---
 
@@ -113,9 +113,9 @@ No stale terms detected.
 
 ## Next action
 
-**Action:** Submit to Spec Validator for initial review.  
-**Owner:** Planner  
-**Expected outcome:** `verdict: ready` or findings list for remediation.
+**Action:** Awaiting Human Plan Approval.  
+**Owner:** Human (Cris)  
+**Expected outcome:** Approval gate `## Human Plan Approval: approved_by_user` must be added to this Shared Context before Task Decomposer can proceed.
 
 ---
 

@@ -14,18 +14,28 @@
 
 ## Estado
 
-**Pendiente** - Será implementado en Fase 2
+**Implementado** — Incremento widget-initial completado
 
-## Estructura Esperada
+## Estructura Real
 
 ```
 chappie-quickshell/
-├── shell.qml                      # Shell principal
+├── shell.qml                      # Entry point (carga módulos y widgets)
 ├── widgets/
 │   ├── ChappieTextWidget.qml      # Widget de texto TTS
-│   └── ChappieStatusWidget.qml    # Widget de estado
+│   └── ChappieStatusWidget.qml    # Widget de estado del daemon
 ├── modules/
-│   └── ChappieState.qml           # Singleton para estado
+│   └── ChappieState.qml           # Singleton: FileView + estado compartido
+├── scripts/
+│   └── test-widget.sh             # Script de prueba manual
+├── docs/
+│   └── specs/
+│       ├── master_spec.md
+│       ├── tasks/
+│       │   └── widget-initial-task-board.md
+│       ├── .working/
+│       └── technical_debt.md
+├── .gitignore
 └── README.md
 ```
 
@@ -42,6 +52,24 @@ chappie-quickshell/
 - Lee: `/tmp/chappie_state.txt`
 - Muestra ícono/animación según estado
 - Estados: idle, listening, thinking, working, speaking
+
+## Ejecución
+
+### Requisitos
+- Quickshell (framework QML/Qt6 para Hyprland)
+- Qt6
+- Hyprland
+
+### Iniciar el widget
+```bash
+quickshell shell.qml
+```
+
+### Probar manualmente
+```bash
+./scripts/test-widget.sh
+```
+Este script simula el flujo completo de TTS escribiendo en los archivos de `/tmp/`.
 
 ## Archivos de Estado (Lee)
 

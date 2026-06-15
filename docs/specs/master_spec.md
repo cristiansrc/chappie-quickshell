@@ -61,21 +61,21 @@ chappie-quickshell/
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    shell.qml (Entry Point)                    │
-│                                                              │
-│  ┌──────────────────────┐   ┌───────────────────────────┐  │
+│                    shell.qml (Entry Point)                  │
+│                                                             │
+│  ┌───────────────────────┐   ┌───────────────────────────┐  │
 │  │  ChappieState         │   │                           │  │
 │  │  (Singleton Module)   │   │   widgets/                │  │
 │  │                       │   │   ├── ChappieTextWidget   │  │
 │  │  FileView instances:  │   │   └── ChappieStatusWidget │  │
 │  │  - tts_text.txt       │   │                           │  │
 │  │  - tts_state.txt      │   └───────────────────────────┘  │
-│  │  - text_enabled.txt   │                                   │
-│  │  - chappie_state.txt  │                                   │
+│  │  - text_enabled.txt   │                                  │
+│  │  - chappie_state.txt  │                                  │
 │  └──────────────────────┘                                   │
-│                                                              │
-│  Lectura: /tmp/chappie_*.txt                                 │
-│  Escritura: Ninguna (read-only consumer)                     │
+│                                                             │
+│  Lectura: /tmp/chappie_*.txt                                │
+│  Escritura: Ninguna (read-only consumer)                    │
 └─────────────────────────────────────────────────────────────┘
 ```
 
